@@ -30,3 +30,13 @@ You can add these to your README file:
 7. Customer Engagement: Analyzed customer votes and restaurant ratings.
 8. Online Ordering Analysis: Compared online ordering availability across restaurant categories.
 9. Data Visualization: Created bar charts, scatter plots, histograms, and heatmaps.
+
+####Skills Demonstrated
+- Python Programming
+- Data Cleaning and Preparation
+- Exploratory Data Analysis (EDA)
+- Data Manipulation using Pandas
+- Statistical Analysis
+- Data Visualization
+- Data Interpretation
+- Analytical Thinking
